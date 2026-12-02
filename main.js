@@ -76,8 +76,14 @@ buy6.addEventListener('click', () => {
     panier.classList.add('show-panier');
 
 })
-
-
+const btn1 = document.getElementById('btn-1');
+const btn2 = document.getElementById('btn-2');
+btn1.addEventListener('click', function () {
+    panier.style.display = 'none';
+})
+btn2.addEventListener('click', function () {
+    panier.style.display = 'none';
+})
 
 const myform = document.getElementById('myform');
 
@@ -162,6 +168,12 @@ myform.addEventListener('submit', function (e) {
     }
 
 });
+const mousemove = document.querySelector('.mousemove');
+
+window.addEventListener('mousemove', (e) => {
+
+
+})
 
 // const title1 = document.getElementById('title1');
 // title1.addEventListener('scroll', () => {
@@ -169,15 +181,32 @@ myform.addEventListener('submit', function (e) {
 // })
 
 
-// const title2 = document.getElementById('title2');
+//------max-width=700px----
 
-// const title3 = document.getElementById('title3');
-// const title4 = document.getElementById('title4');
+const menu = document.querySelector(".menu");
+const showMenu = document.getElementById("showMenu");
+const logo = document.querySelector('.logo');
 
-// const mousemove = document.querySelector('.mousemove');
+menu.addEventListener('click', function () {
+    menu.style.display = 'none';
+    menu.style.marginLeft = '0px';
+    showMenu.style.visibility = 'visible';
+    showMenu.style.marginLeft = '530px';
+    logo.style.color = '#27ae60';
+})
+showMenu.addEventListener('click', function () {
+    menu.style.display = 'block';
+    logo.style.color = '#fff';
+})
+window.addEventListener('scroll', function () {
+    menu.style.display = 'none';
+    menu.style.marginLeft = '0px';
+    showMenu.style.visibility = 'visible';
+    showMenu.style.marginLeft = '530px';
+    logo.style.color = '#27ae60';
+})
 
-// window.addEventListener('mousemove', (e) => {
-//     console.log(e);
 
-// })
+
+
 

@@ -18,6 +18,8 @@ html {
     font-size: 62.5%;
 }
 
+/*-----TETE----*/
+
 header {
     display: flex;
     align-items: center;
@@ -33,10 +35,6 @@ header {
     z-index: 10;
 }
 
-.menu {
-    display: flex;
-}
-
 .logo {
     color: #27ae60;
     font-weight: 700;
@@ -45,6 +43,11 @@ header {
 
 .logo span {
     color: #273e60;
+}
+
+.menu {
+    display: flex;
+    margin-left: 500px;
 }
 
 .menu li {
@@ -95,6 +98,64 @@ header {
     color: #000;
 }
 
+#showMenu {
+    padding: 6px;
+    color: white;
+    background-color: #27ae60;
+    border: 1px solid #27ae60;
+    visibility: hidden;
+}
+
+@media(max-width:700px) {
+    .logo {
+        font-size: 20px;
+        position: absolute;
+        z-index: 4;
+        color: #fff;
+    }
+
+    .logo span {
+        color: #273e60;
+    }
+
+    .menu {
+        display: block;
+        background-color: #27ae60;
+        width: 100%;
+        height: 200px;
+        position: absolute;
+        margin-left: 0;
+        top: 0;
+        left: 0;
+        right: 0;
+        z-index: 2;
+
+    }
+
+    .menu li {
+        padding-top: 20px;
+        text-align: center;
+    }
+
+    .menu li a {
+        color: #fff;
+    }
+
+    .menu li a::before {
+        background-color: #273e60;
+    }
+
+    .menu li a::after {
+        background-color: #273e60;
+    }
+
+    .menu li a:hover {
+        color: red;
+    }
+
+
+}
+
 /*home css*/
 
 #home {
@@ -122,6 +183,7 @@ header {
 
 #home .left h1 {
     font-size: 40px;
+    color: #273e60;
 }
 
 #home .left p {
@@ -133,7 +195,7 @@ header {
     margin-top: 20px;
     width: fit-content;
     padding: 5px 10px;
-    background-color: #000;
+    background-color: #273e60;
     border: 0;
     transition: 0.5s;
     position: relative;
@@ -200,7 +262,7 @@ header {
 
 .panier {
     background-color: #27ae60;
-    height: 200px;
+    height: 220px;
     width: 200px;
     text-align: center;
     border-radius: 20px;
@@ -364,6 +426,7 @@ header {
 
 .about .left img {
     width: 90%;
+    height: 300px;
 }
 
 .about .right {
@@ -396,7 +459,7 @@ header {
 
 .about .right button a:hover {
     letter-spacing: 1px;
-    color: #000;
+    color: #273e60;
 }
 
 /*comment section css*/
