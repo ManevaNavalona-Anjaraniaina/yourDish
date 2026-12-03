@@ -6,11 +6,11 @@ https://manevanavalona-anjaraniaina.github.io/yourDish/
 
 ##Fonctionnalités Principales:
 
-*Design 100% Responsive:*
-
-Adaptation fluide sur mobile , tablette et ordinateur grâce à une Media Queries et Flexbox de CSS;
+*Design 100% Responsive:*\
+Adaptation fluide sur mobile , tablette et ordinateur grâce à une Media Queries et Flexbox de CSS.
 
 *Navigation intuitive:*\
 Barre de navigation fixe avec menu hamburger interactif pour les écrans de moins de 768px.
+
 
  
