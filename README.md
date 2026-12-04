@@ -4,7 +4,7 @@
 Voici le lien
 https://manevanavalona-anjaraniaina.github.io/yourDish/
 
-##Fonctionnalités Principales:
+## Fonctionnalités Principales:
 
 *Design 100% Responsive:*\
 Adaptation fluide sur mobile , tablette et ordinateur grâce à une Media Queries et Flexbox de CSS.
